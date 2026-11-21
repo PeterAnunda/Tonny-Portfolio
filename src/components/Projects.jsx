@@ -1,12 +1,20 @@
-import { FaCode, FaExternalLinkAlt, FaRocket } from 'react-icons/fa';
+import { FaCode, FaExternalLinkAlt, FaRocket, FaWhatsapp } from 'react-icons/fa';
 
 const Projects = () => {
   const projects = [
     {
-      title: "Children's Home Discovery & Donation Platform",
-      description: "Architected a full-stack solution featuring geospatial search to connect donors with local homes. Engineered a robust multi-role backend to manage complex transaction histories securely.",
-      tech: ["Python", "Java", "PostgreSQL", "Geospatial API"],
-      icon: <FaRocket className="text-teal-500" />
+      title: "Paza Companion",
+      description: "WhatsApp-first community assistant that lets users browse and join activities, post requests, take surveys and redeem incentives in plain conversation. An LLM tool-calling layer routes free-text messages to the right action. It also defers onboarding until it's needed and replays the user's original request afterwards.",
+      tech: ["TypeScript", "Node.js", "Prisma", "Redis", "LLM tool-calling"],
+      icon: <FaWhatsapp className="text-teal-500" />,
+      link: "https://paza.social/companion"
+    },
+    {
+      title: "Green Sprout",
+      description: "Platform that connects children's homes with donors and prospective adoptive parents. Role-based workspaces for home admins, social workers and parents cover funding goals, donations, adoption casework with eligibility checks, encrypted document storage and secure case messaging.",
+      tech: ["PHP", "PostgreSQL", "Full-text search", "Docker"],
+      icon: <FaRocket className="text-teal-500" />,
+      link: "https://green-sprout.onrender.com"
     },
     {
       title: "Community Resource Sharing Mobile App",
@@ -43,9 +51,17 @@ const Projects = () => {
                   <div className="p-3 bg-teal-50 rounded-2xl group-hover:bg-teal-500 group-hover:text-white transition-colors duration-300">
                     {project.icon}
                   </div>
-                  <a href="#" className="text-slate-300 hover:text-teal-500 transition-colors">
-                    <FaExternalLinkAlt size={18} />
-                  </a>
+                  {project.link && (
+                    <a
+                      href={project.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={`Open ${project.title}`}
+                      className="text-slate-300 hover:text-teal-500 transition-colors"
+                    >
+                      <FaExternalLinkAlt size={18} />
+                    </a>
+                  )}
                 </div>
 
                 <h3 className="text-2xl font-black text-slate-800 mb-4 group-hover:text-teal-600 transition-colors">

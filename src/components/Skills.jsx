@@ -5,12 +5,12 @@ const Skills = () => {
     {
       title: "Languages",
       icon: <FaTerminal />,
-      items: ["Python (Advanced)", "Java", "Go (Golang)", "SQL", "C++", "JavaScript"]
+      items: ["Python (Advanced)", "TypeScript", "Java", "Go (Golang)", "SQL", "C++", "JavaScript"]
     },
     {
       title: "Backend & DevOps",
       icon: <FaServer />,
-      items: ["Docker", "Linux (Debian/Ubuntu)", "PostgreSQL", "LDAP / Samba", "Cloud Integration"]
+      items: ["Node.js / Express", "Docker", "Linux (Debian/Ubuntu)", "PostgreSQL", "Redis", "Prisma ORM", "LDAP / Samba", "Cloud Integration"]
     },
     {
       title: "Frameworks & Testing",
@@ -20,7 +20,7 @@ const Skills = () => {
     {
       title: "Core Architecture",
       icon: <FaMicrochip />,
-      items: ["Hexagonal / CQRS", "Agile Methodology", "RESTful APIs", "Advanced DSA"]
+      items: ["Hexagonal / CQRS", "Agile Methodology", "RESTful APIs", "LLM integration (OpenRouter)", "Advanced DSA"]
     }
   ];
 

@@ -1,6 +1,17 @@
 const Experience = () => {
   const experiences = [
     {
+      company: "Paza Social",
+      role: "Backend Developer",
+      period: "Aug 2026 to Present",
+      points: [
+        "Built the backend for Paza Companion, a WhatsApp community bot, from scratch in Node.js, TypeScript, Express, Prisma, PostgreSQL and Redis, and deployed it on Render.",
+        "Designed an LLM conversation engine with intent registration and tool-calling across 11 actions. If the model can't handle a message, it falls back step by step to a general answer, then a fallback reply.",
+        "Serialized message processing per user with a keyed queue, so fast replies can't corrupt a conversation session.",
+        "Built a multi-tenant business API with three authentication layers (API key, tenant and admin) and Redis-backed rate limiting. It powers the paza.social/companion dashboard."
+      ]
+    },
+    {
       company: "OneDev",
       role: "AI Research & Development Intern",
       period: "Jan 2024 — June 2024",
