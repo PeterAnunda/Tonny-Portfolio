@@ -18,7 +18,7 @@ const Projects = () => {
     },
     {
       title: "Shiriki",
-      description: "App for lending, borrowing and giving things away between neighbours, on Android and the web. Nearby items are found with geohash range queries, filtered by true distance and sorted closest first, while only an approximate location (about 1 km) is ever stored. CI tests the app and its Firestore security rules on every push.",
+      description: "Lend, borrow and give things with your neighbours, on Android and the web. Sign in with an emailed link or Google, set your area, then post items with up to four photos or browse what's nearby within 2 to 25 km, by category or search. Only an approximate location (about 1 km) is ever stored.",
       tech: ["Flutter", "Firebase", "Firestore", "Geohashing"],
       icon: <FaCode className="text-teal-500" />,
       link: "https://sharewithus.web.app"
