@@ -17,10 +17,11 @@ const Projects = () => {
       link: "https://green-sprout.onrender.com"
     },
     {
-      title: "Community Resource Sharing Mobile App",
-      description: "Engineered a Flutter-based mobile ecosystem integrated with Firebase. Leveraged advanced Data Structures and Algorithms (DSA) to optimize resource matching logic for 100+ active users.",
-      tech: ["Flutter", "Firebase", "DSA", "NoSQL"],
-      icon: <FaCode className="text-teal-500" />
+      title: "Shiriki",
+      description: "App for lending, borrowing and giving things away between neighbours, on Android and the web. Nearby items are found with geohash range queries, filtered by true distance and sorted closest first, while only an approximate location (about 1 km) is ever stored. CI tests the app and its Firestore security rules on every push.",
+      tech: ["Flutter", "Firebase", "Firestore", "Geohashing"],
+      icon: <FaCode className="text-teal-500" />,
+      link: "https://sharewithus.web.app"
     }
   ];
 
